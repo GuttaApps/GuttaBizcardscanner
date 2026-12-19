@@ -112,3 +112,18 @@ footer.site {
 }
 footer.site .inner { padding-top: 20px; padding-bottom: 32px; }
 footer.site a { color: var(--muted); }
+
+/* Help page */
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.table-wrap.wide table { min-width: 520px; }
+.toc ol { margin: 8px 0 0; padding-left: 22px; columns: 2 220px; column-gap: 24px; }
+.toc li { break-inside: avoid; margin: 2px 0; }
+.help h2 { scroll-margin-top: 16px; padding-top: 8px; border-top: 1px solid var(--line); }
+.help h2:first-of-type { border-top: 0; }
+.help li { margin: 4px 0; }
+.help .top { margin-top: 40px; font-size: 15px; }
+@media print {
+  header.site nav, .help .top { display: none; }
+  .help h2 { break-after: avoid; }
+  .table-wrap { overflow: visible; }
+}
