@@ -17,7 +17,7 @@
 
 <main class="help">
   <h1>Help</h1>
-  <p class="meta">Version 1.0 (build 2) for iPhone and iPad · Updated 19 December 2026</p>
+  <p class="meta">Version 1.1 for iPhone and iPad · Updated 24 December 2026</p>
 
   <nav class="toc summary" aria-label="Contents">
     <strong>Contents</strong>
@@ -31,6 +31,8 @@
       <li><a href="#exporting-contact-files">Exporting contact files</a></li>
       <li><a href="#importing-from-camcard-and-other-apps">Importing from CamCard and other apps</a></li>
       <li><a href="#how-fields-are-organised">How fields are organised</a></li>
+      <li><a href="#my-card-and-updates">My Card and updates</a></li>
+<li><a href="#value-add-functions">Value-add functions</a></li>
       <li><a href="#settings-reference">Settings reference</a></li>
       <li><a href="#privacy-and-your-data">Privacy and your data</a></li>
       <li><a href="#troubleshooting">Troubleshooting</a></li>
@@ -39,16 +41,15 @@
   </nav>
 
 <h2 id="welcome">Welcome</h2>
-<p>Gutta Business Card Scanner turns business cards into contacts: scan one card or a whole stack, check the details, then save them to Contacts or export them as a contact file. This guide covers version 1.0 (build 2) for iPhone and iPad.</p>
+<p>Gutta Business Card Scanner turns business cards into contacts: scan one card or a whole stack, check the details, then save them to Contacts or export them as a contact file. This guide covers version 1.1 for iPhone and iPad.</p>
 <p><strong>Private by design.</strong> Text is read on your device and card photos never leave it. There are no accounts, ads or tracking. Contacts access is optional, and the app asks for it only when you choose to save.</p>
-<p><strong>New in build 2</strong></p>
+<p><strong>Highlights</strong></p>
 <ul>
 <li><strong>Import from Other Apps</strong>: bring in cards exported from CamCard and other card scanner apps (vCard, CSV or Excel).</li>
 <li><strong>Several cards in one photo</strong> is more reliable, and a photo read as one mixed-up card is held back with a red <strong>Several cards?</strong> label instead of being saved.</li>
-<li>The AI agent option is now called <strong>AI agent (agino.ai)</strong>.</li>
 </ul>
 <h2 id="getting-started">Getting started</h2>
-<p>The home screen has everything you need: <strong>Scan Cards</strong>, <strong>Choose Photos</strong>, <strong>Import from Other Apps</strong>, and <strong>My Cards</strong> once you have some. <strong>Settings</strong> is in the top corner.</p>
+<p>The home screen has everything you need: <strong>Scan Cards</strong>, <strong>Several Cards at Once</strong>, <strong>Choose Photos</strong>, <strong>My Card</strong>, and <strong>My Cards</strong> once you have some. <strong>Import from Other Apps</strong> is in Settings. <strong>Settings</strong> is in the top corner.</p>
 <p>The app asks for a permission only when a feature needs it:</p>
 <div class="table-wrap wide"><table>
 <thead>
@@ -88,6 +89,8 @@
 <p>For two-sided cards, turn on <strong>Two-sided cards</strong> in Settings → Scanning, then scan the front and back of each card one after the other.</p>
 <p><strong>From photos</strong></p>
 <p>Tap <strong>Choose Photos</strong> and pick up to 30 photos. With <strong>Find several cards in one photo</strong> on (it is on by default), a photo of several cards is split into one card each.</p>
+<p><strong>Several cards at once</strong></p>
+<p>Lay up to 10 cards flat, tap <strong>Several Cards at Once</strong> and take one photo from straight above. Each card becomes its own card. <strong>Scan Cards</strong> uses Apple's document scanner, which looks for one document at a time, so use it for one card per page.</p>
 <p><strong>Several cards in one photo: tips</strong></p>
 <ul>
 <li>Lay the cards flat on a plain, non-shiny surface, such as a sheet of paper or a matte cloth.</li>
@@ -172,6 +175,7 @@
 <li><strong>Save as a Separate Contact</strong>.</li>
 <li><strong>Skip This Card</strong>.</li>
 </ul>
+<p><strong>Save directly to Contacts.</strong> The switch under <strong>Scan Cards</strong> on the home screen turns automatic saving on or off before you scan. The first time, the app explains why it needs Contacts access before iOS asks.</p>
 <p><strong>Automatic saving.</strong> Turn on <strong>Save to Contacts automatically</strong> in Settings → Saving to save each card as soon as it’s read. <strong>If the contact already exists</strong> sets what happens to matches: <strong>Let me review it</strong> (the default), <strong>Add new details to the existing contact</strong>, <strong>Skip the card</strong> or <strong>Save as a separate contact</strong>. Cards missing key details, possible duplicates matched only by name, and cards marked <strong>Several cards?</strong> always wait for you.</p>
 <h2 id="exporting-contact-files">Exporting contact files</h2>
 <p>Exporting needs no permission. It makes a contact file (vCard, .vcf) and opens the share sheet, so you can send it to Contacts, Google Contacts, Outlook, a CRM, email or Files.</p>
@@ -186,7 +190,7 @@
 <p>You can bring in cards you scanned with another app. It’s optional: the file is read on your device, and imported cards stay in the app until you save or export them.</p>
 <ol>
 <li>In the other app, export your cards as a <strong>vCard (.vcf)</strong>, <strong>CSV</strong> or <strong>Excel (.xlsx)</strong> file and save it to Files or iCloud Drive. You can also email it to yourself and save the attachment.</li>
-<li>In Gutta Business Card Scanner, tap <strong>Import from Other Apps</strong> on the home screen, or <strong>More</strong> → <strong>Import from Other Apps…</strong> on <strong>Scanned Cards</strong>.</li>
+<li>In Gutta Business Card Scanner, go to <strong>Settings</strong> → <strong>Import from Other Apps…</strong>, or <strong>More</strong> → <strong>Import from Other Apps…</strong> on <strong>Scanned Cards</strong>.</li>
 <li>Tap <strong>Choose File…</strong> and pick one or more files. The app shows how many cards it found and the first few.</li>
 <li>Check the list name (it starts as “Imported –” plus the file name) and leave <strong>Skip cards already in this app</strong> on to avoid repeats.</li>
 <li>Tap <strong>Import</strong>.</li>
@@ -244,32 +248,81 @@
 <td>Contacts access (your iCloud, Google or Outlook contacts on this device)</td>
 </tr>
 <tr>
-<td>AI agent (agino.ai)</td>
+<td>AI agent</td>
 <td>Hard layouts, mixed languages</td>
-<td>The card’s text, to your agino.ai agent</td>
-<td>The agent’s HTTPS address and model</td>
-</tr>
-<tr>
-<td>Others (you specify)</td>
-<td>Your own choice of AI service</td>
-<td>The card’s text, to that service</td>
-<td>Its address ending in /v1, a model name, and an API key if it needs one</td>
+<td>The card’s text, to My AI Agent (your own agent), or optionally to another service you specify</td>
+<td>The agent’s HTTPS address and AI Model (another service: its address ending in /v1, a model name, and an API key if it needs one)</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>Set up the AI agent (agino.ai)</strong></p>
+<p><strong>Set up the AI agent</strong></p>
 <ol>
-<li>Settings → <strong>How fields are organised</strong> → <strong>AI agent (agino.ai)</strong>.</li>
-<li>Enter the agent’s HTTPS address and the model name (the default is llama3.2:3b).</li>
+<li>Settings → <strong>How fields are organised</strong> → <strong>AI agent</strong>, then under <strong>Service</strong> choose <strong>My AI Agent</strong>.</li>
+<li>Enter the agent’s HTTPS address, then type the model it runs in the <strong>AI Model</strong> field.</li>
 <li>Tap <strong>Test connection</strong>.</li>
 </ol>
-<p><strong>Set up Others (you specify)</strong></p>
+<p><strong>Optional: use another service</strong></p>
 <ol>
-<li>Choose <strong>Others (you specify)</strong> and enter a service name, its base address ending in /v1, and a model name.</li>
+<li>Under <strong>AI agent</strong> → <strong>Service</strong>, choose <strong>Other (optional)</strong> and enter a service name, its base address ending in /v1, and a model name.</li>
 <li>Enter the API key if the service needs one. It’s kept in this device’s Keychain.</li>
 <li>Tap <strong>Test connection</strong>.</li>
 </ol>
 <p>If an AI option can’t be reached, the card is read on the device instead and a note says so. Nothing is lost. AI results can be wrong, so check each card before saving.</p>
+<h2 id="my-card-and-updates">My Card and updates</h2>
+<p><strong>My Card</strong> shares your own details as a QR code. On the home screen, tap <strong>My Card</strong>, then <strong>Fill from My Contact…</strong> to copy your own contact card (only the contact you pick is read; no Contacts access is needed), or type your details. Show the QR code and the other person points their phone camera at it to add you. <strong>Share as Contact File</strong> sends the same details by message or email. My Card is kept only on this device.</p>
+<p><strong>Check for Updates</strong> is on the home screen, in Help and in Settings → About. It asks the App Store whether a newer version is out and offers to open the App Store if there is one. Beta testers get new versions through the TestFlight app.</p>
+
+<h2 id="value-add-functions">Value-add functions</h2>
+<p>Settings → <strong>Value-add functions</strong> has optional tools that work on your photos, your address book and contacts you have in other apps. Each one is off until you use it, runs on your device, and changes nothing in Contacts until you choose.</p>
+<p><strong>Pause, continue and background.</strong> While a task runs you can tap <strong>Pause</strong>, then <strong>Continue</strong> later, or <strong>Stop</strong> and keep what was found. You can leave the screen and the task keeps going. With <strong>Continue in the background</strong> on, a task keeps working for the short time iOS allows after you switch apps; it then waits and carries on by itself when you open the app again. You get a notification when a task finishes in the background if you allowed notifications.</p>
+
+<h3 id="find-cards-in-my-photos">Find cards in my photos</h3>
+<ol>
+<li>Settings → Value-add functions → <strong>Find Cards in My Photos</strong>.</li>
+<li>Choose where to look (last 30 days, last 12 months or all photos) and tap <strong>Search My Photos</strong>. The first time, iOS asks for access to your photos.</li>
+<li>Photos that look like business cards appear ticked. Tap any to leave it out, then tap <strong>Add</strong>.</li>
+</ol>
+<p><strong>Look for new cards automatically</strong> checks photos taken since the last check when you open the app, and asks you before adding anything. Each photo is checked once. No photo is uploaded, and photos kept only in iCloud aren’t downloaded.</p>
+
+<h3 id="check-my-contacts">Check my contacts</h3>
+<p>Lists contacts with no name, no phone or email, emails that look wrong, phone numbers without a country code, names in all capitals, and duplicates. Tap one to open and fix it. Nothing is changed for you. It needs Contacts access, asked only when you choose this.</p>
+
+<h3 id="organise-my-address-book">Organise my address book</h3>
+<ol>
+<li>Choose what to look for: tidy names in all capitals, add country codes to phone numbers (choose your home country), merge duplicates, group contacts by company.</li>
+<li>Tap <strong>Find Changes</strong>. Each proposed change is listed; merges are not ticked to start with.</li>
+<li>Tap <strong>Back Up My Contacts…</strong> to keep a copy of every contact as one contact file.</li>
+<li>Tick the changes you want and tap <strong>Apply</strong>. Merging keeps one contact with every phone, email and address and deletes the others; this can’t be undone except from your backup.</li>
+</ol>
+
+<h3 id="contacts-from-social-apps">Extract contacts from my social apps</h3>
+<p>iOS doesn’t let one app read another app’s data, so the app reads the export each service provides, or screenshots. Choose the app from the list and follow its steps:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>App</th>
+<th>What to use</th>
+<th>What you get</th>
+</tr>
+</thead>
+<tbody>
+<tr><td>LinkedIn</td><td>Settings → Data privacy → Get a copy of your data → Connections</td><td>Name, company, position, profile link; email if the person allows it</td></tr>
+<tr><td>WeChat</td><td>Screenshots of profiles or shared contact cards</td><td>The text on the screen</td></tr>
+<tr><td>WhatsApp</td><td>A chat → Export Chat → Without Media</td><td>People not in your contacts, by phone number</td></tr>
+<tr><td>LINE</td><td>Screenshots of profiles</td><td>The text on the screen</td></tr>
+<tr><td>Messenger / Facebook</td><td>Accounts Centre → Download your information → Friends, JSON</td><td>Names</td></tr>
+<tr><td>Instagram</td><td>Accounts Centre → Download your information → Followers and following, JSON</td><td>Usernames and profile links</td></tr>
+<tr><td>Discord</td><td>Data &amp; Privacy → Request all of my Data</td><td>Friends’ usernames</td></tr>
+<tr><td>Telegram</td><td>Telegram Desktop → Export Telegram data → Contacts list, JSON</td><td>Names and phone numbers</td></tr>
+<tr><td>Other app</td><td>A contact file (.vcf) or spreadsheet (.csv), or screenshots</td><td>Whatever the file holds</td></tr>
+</tbody>
+</table></div>
+<p>Contacts already in your address book are marked and not ticked. Ticked contacts are added to My Cards in a list named after the app, where you can check them and save them to Contacts.</p>
+
+<h3 id="contacts-from-emails">Extract contacts from my emails</h3>
+<p>The app doesn’t sign in to your mailbox. It reads email files you save, on your device: <strong>.mbox</strong> mailboxes (Gmail’s Google Takeout, Mail on a Mac → Mailbox → Export Mailbox) and <strong>.eml</strong> emails (Outlook on the web or the new Outlook → Download). Choose your email service from the list (Outlook, Gmail, iCloud Mail, Yahoo Mail or other) for its steps, choose how far back to look, then <strong>Choose Email Files…</strong>. You can also paste a signature.</p>
+<p>Each person who wrote to you becomes one contact, with details from their signature: name, title, company, phone and website. Newsletters, mailing lists and no-reply senders are left out, and so are you. Large mailboxes take a while: pause, leave the app and continue later.</p>
+
 <h2 id="settings-reference">Settings reference</h2>
 <p>Open <strong>Settings</strong> from the home screen. Changes take effect straight away.</p>
 <div class="table-wrap wide"><table>
@@ -321,6 +374,16 @@
 <td>On</td>
 <td>Splits a photo of several cards into one card each</td>
 </tr>
+<tr>
+<td>Look for new cards automatically</td>
+<td>Off</td>
+<td>Checks new photos for business cards when you open the app, and asks before adding them</td>
+</tr>
+<tr>
+<td>Continue in the background</td>
+<td>On</td>
+<td>Value-add tasks keep going for a short time after you leave the app, then carry on when you return</td>
+</tr>
 </tbody>
 </table></div>
 <p><strong>About</strong> shows the app’s version number; please include it when you contact support.</p>
@@ -356,7 +419,7 @@
 </tr>
 <tr>
 <td>Card text for the AI options</td>
-<td>Sent only to the agino.ai agent or service you set up, and only when you choose that option</td>
+<td>Sent only to My AI Agent or the service you set up, and only when you choose that option</td>
 </tr>
 </tbody>
 </table></div>
@@ -400,11 +463,11 @@
 <td>On purpose: cards missing key details, possible duplicates and <strong>Several cards?</strong> cards wait for you.</td>
 </tr>
 <tr>
-<td>The agino.ai agent won’t connect</td>
-<td>Check the address starts with https://, the model name is right, and the device can reach the agent (turn on its VPN if it needs one). Tap <strong>Test connection</strong>.</td>
+<td>My AI Agent won’t connect</td>
+<td>Check the address starts with https://, the AI Model is right, and the device can reach the agent (turn on its VPN if it needs one). Tap <strong>Test connection</strong>.</td>
 </tr>
 <tr>
-<td>“API key was refused” (Others)</td>
+<td>“API key was refused” (AI agent, other service)</td>
 <td>Check the key with the provider, that the address ends in /v1, and the model name.</td>
 </tr>
 <tr>

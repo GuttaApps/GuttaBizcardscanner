@@ -17,7 +17,7 @@
 
 <main>
   <h1>Privacy Policy</h1>
-  <p class="meta">Effective 19 December 2026 · Applies to Gutta Business Card Scanner for iPhone and iPad, and to future versions for Android, the web and Windows.</p>
+  <p class="meta">Effective 24 December 2026 · Applies to Gutta Business Card Scanner for iPhone and iPad, and to future versions for Android, the web and Windows.</p>
 
   <div class="summary">
     <strong>The short version</strong>
@@ -40,30 +40,36 @@
     <tr><td>Card details (names, phone numbers, emails and so on)</td><td>Saved inside the app on your device, in the lists you create, until you delete them, save them or delete the app.</td></tr>
     <tr><td>Your contacts</td><td>Read only if you give the app Contacts access, and only on your device, to find duplicates, show your accounts and groups, and save or update contacts. Never copied off your device by the app.</td></tr>
     <tr><td>Files you import from other card apps (vCard, CSV, Excel)</td><td>Read on your device only. The cards in them are added to a list in the app, like scanned cards. Nothing is uploaded, and nothing is saved to Contacts unless you choose to.</td></tr>
+    <tr><td>Value-add functions (optional, off until you use them)</td><td>Find Cards in My Photos reads photos in your library on your device to spot business cards; photos kept only in iCloud are not downloaded. Check My Contacts and Organise My Address Book read your contacts on your device, and change them only when you tap Apply. Extract Contacts from My Social Apps and from My Emails read export files and email files you choose, on your device; the copies the app keeps to finish the task stay inside the app and are deleted when you clear the results. Nothing is uploaded, and we receive nothing.</td></tr>
+    <tr><td>My Card (your own details for the QR code)</td><td>Saved inside the app on your device. It is shared only when you show the QR code or share the contact file yourself. "Fill from My Contact" reads only the one contact you pick, without Contacts access.</td></tr>
     <tr><td>Settings</td><td>Saved in a file inside the app on your device.</td></tr>
     <tr><td>API keys you enter</td><td>Saved in the device's secure storage (the iOS Keychain; on Android, the Android Keystore). Sent only to the service they belong to.</td></tr>
   </table>
   <p>The app's files on your device can be included in your own device backups (for example iCloud Backup or Google backup), under your backup provider's terms. We cannot access these backups.</p>
 
-  <h2 id="field-options">3. How fields are organised: the four options</h2>
-  <p>In Settings, you choose how the app turns the recognised text into contact fields. Only options 3 and 4 send anything off your device, and they are off unless you turn them on.</p>
+  <h2 id="field-options">3. How fields are organised: the three options</h2>
+  <p>In Settings, you choose how the app turns the recognised text into contact fields. Only option 3, AI agent, sends anything off your device, and it is off unless you turn it on.</p>
   <table>
     <tr><th>Option</th><th>What is sent, and where</th></tr>
     <tr><td>1. On-device (contacts offline)</td><td>Nothing. The app works without a network.</td></tr>
     <tr><td>2. My contacts on cloud</td><td>Nothing is sent by the app. It compares the card with the contacts already on your device (including those synced from iCloud, Google or Outlook). It needs Contacts access.</td></tr>
-    <tr><td>3. AI agent (agino.ai)</td><td>The recognised text of the card (not the photo) is sent to the agino.ai agent whose address you enter, only to organise that card's fields.</td></tr>
-    <tr><td>4. Others (user specifies)</td><td>The recognised text of the card (not the photo) is sent to the AI service you specify, with the API key you enter. That service's own privacy policy applies to what it receives. We do not receive it.</td></tr>
+    <tr><td>3. AI agent: My AI Agent</td><td>The recognised text of the card (not the photo) is sent to your own AI agent, at the address you enter, only to organise that card's fields.</td></tr>
+    <tr><td>3. AI agent: another service (optional)</td><td>The recognised text of the card (not the photo) is sent to the AI service you specify, with the API key you enter. That service's own privacy policy applies to what it receives. We do not receive it.</td></tr>
   </table>
   <p>If an AI option can't be reached, the app reads the card on the device instead and tells you.</p>
 
   <h2>4. When you export or share</h2>
   <p>When you export a card or a list as a contact file (vCard), the app opens your device's share sheet. The file goes only where you send it, such as Contacts, email, a cloud drive or a CRM app. What happens after that is governed by that app or service.</p>
 
+  <h3>Check for Updates</h3>
+  <p>When you tap <em>Check for Updates</em>, the app asks Apple's App Store lookup service for the latest version of this app, using the app's own identifier and your region. Nothing about you or your cards is sent, and it happens only when you tap the button.</p>
+
   <h2>5. Permissions</h2>
   <ul>
     <li><strong>Camera:</strong> to scan cards. Scanning on Android uses Google's on-device document scanner, which does not need the camera permission.</li>
-    <li><strong>Photos:</strong> to choose card photos. On iPhone and iPad the app uses the system photo picker, so it sees only the photos you pick.</li>
-    <li><strong>Contacts (optional):</strong> to save, merge and check duplicates. You can scan, keep and export cards without it, and you can change it at any time in your device's Settings.</li>
+    <li><strong>Photos:</strong> to choose card photos. Choose Photos uses the system photo picker, so the app sees only the photos you pick. Only if you use <em>Find Cards in My Photos</em> in Settings does the app ask for access to your photo library, which it reads on your device.</li>
+    <li><strong>Notifications (optional):</strong> only if you turn on <em>Continue in the background</em>, to tell you when a task has finished. Notifications are created on your device.</li>
+    <li><strong>Contacts (optional):</strong> to save, merge and check duplicates, and, only if you choose Check My Contacts or Organise My Address Book, to check or tidy your address book on your device. You can scan, keep and export cards without it, and you can change it at any time in your device's Settings.</li>
   </ul>
 
   <h2>6. What we do not do</h2>
